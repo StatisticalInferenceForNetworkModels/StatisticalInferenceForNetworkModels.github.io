@@ -63,8 +63,3 @@ git push
 The site updates about a minute later.
 
 **Undoing a mistake:** `git revert --no-edit HEAD` followed by `git push` restores the previous version.
-
-## Publishing with Netlify instead
-
-Drag this folder onto https://app.netlify.com/drop.
-To keep sinm.network on Netlify, add it under *Domain management* and change the domain's DNS records as Netlify instructs.
