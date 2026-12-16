@@ -93,10 +93,12 @@ Submit by sending the abstract to <a href="mailto:submissions@sinm.network">subm
   ],
 
   organizers: [
+    { name: "Alec Kirkley*", affiliation: "University of Hong Kong", url: "https://aleckirkley.netlify.app/" },
     { name: "Avanti Athreya", affiliation: "Johns Hopkins University", url: "https://engineering.jhu.edu/ams/faculty/avanti-athreya/" },
     { name: "George Cantwell", affiliation: "University of Cambridge", url: "https://www.george-cantwell.com/" },
     { name: "Caterina De Bacco", affiliation: "TU Delft", url: "https://www.cdebacco.com/" },
-    { name: "Alec Kirkley", affiliation: "University of Hong Kong", url: "https://aleckirkley.com/" },
     { name: "Robert Lunde", affiliation: "Washington University in St. Louis", url: "https://rslunde.github.io/" }
-  ]
+  ],
+  // Shown under the organizer list (HTML allowed). Leave out to show nothing.
+  organizersNote: `* Contact organizer: <a href="mailto:alec.w.kirkley@gmail.com">alec.w.kirkley@gmail.com</a>`
 });

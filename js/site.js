@@ -74,7 +74,8 @@
       block("about", "", d.intro) +
       block("schedule", "Schedule", d.schedule, schedule) +
       block("invited", "Invited Speakers", d.invited, people) +
-      block("organizers", "Organizers", d.organizers, people) +
+      block("organizers", "Organizers", d.organizers, function (v) {
+        return people(v) + (d.organizersNote ? '<p class="note">' + d.organizersNote + "</p>" : ""); }) +
       "</div></main>" +
       '<footer class="wrap">' + esc(C.title) + " · A NetSci satellite symposium · " + link(C.email, "mailto:" + C.email) + "</footer>";
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
