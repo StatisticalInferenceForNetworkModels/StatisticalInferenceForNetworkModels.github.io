@@ -1,6 +1,6 @@
 # SINM website (sinm.network)
 
-A plain static site: no Jekyll, no build step, nothing to install.
+This is a plain static site to simplify things.
 GitHub Pages publishes it directly from this repository.
 
 ## What's in the repository
