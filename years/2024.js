@@ -2,7 +2,7 @@
 SINM.addYear({
   year: 2024,
   tagline: "A NetSci 2024 Satellite Symposium",
-  hero: "/images/quebec.jpg",
+  hero: "/assets/images/quebec.jpg",
   keyDates: [
     "Meeting June 17, 2024"
   ],
@@ -49,7 +49,7 @@ We invite abstracts of new and/or previously published work for contributed talk
 </ul>
 <p><h1 id="instructions">Extended Abstract Instructions</h1>
 <ul>
-<li>Extended abstract format. <a href="/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
+<li>Extended abstract format. <a href="/assets/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
 <li>1-page maximum, PDF format.</li>
 <li>PDF may contain a figure.</li>
 <li><font color="red">Please remove all author names and affiliations from the abstract. Reviews will be double-blind.</font></li>

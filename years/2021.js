@@ -2,7 +2,7 @@
 SINM.addYear({
   year: 2021,
   tagline: "A Networks 2021 Satellite Symposium",
-  hero: "/images/netsci2021.jpg",
+  hero: "/assets/images/netsci2021.jpg",
   keyDates: [
     "Due April 23",
     "Reviews April 30",
@@ -46,7 +46,7 @@ The deadline for abstract submission is <strong>April 23, 2021</strong>, and acc
 <p><h1 id="instructions">Extended Abstract Instructions</h1>
 Abstract submission will be <strong>double blind</strong> and handled by EasyChair. Guidelines:
 <ul>
-<li>Extended abstract format. <a href="/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
+<li>Extended abstract format. <a href="/assets/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
 <li>1-page maximum, PDF format.</li>
 <li>PDF may contain a figure.</li>
 <li><font color="red">Please remove all author names and affiliations from the abstract. Reviews will be double blind.</font></li>

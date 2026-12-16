@@ -1,2 +1,34 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Page not found · SINM</title><link rel="stylesheet" href="/css/style.css"></head>
-<body><div class="wrap" style="padding:60px 20px"><h1>Page not found</h1><p>This page doesn't exist. <a href="/">Go to the SINM home page</a>.</p></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · SINM</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/config.js"></script>
+  <script>
+    /* Sends visitors from old addresses to their new place, e.g.
+       /assets/sinm2019/schedule.html -> /archive/2019/schedule.html
+       /2024/ or /sinm2024/           -> /archive/2024/  (current year -> home page)
+       /invited/ or /schedule/        -> sections of the home page          */
+    (function () {
+      var cur = window.SINM_CONFIG.currentYear, p = location.pathname, h = location.hash, m, to = null;
+      function yearUrl(y, rest) { return +y === cur ? "/" : "/archive/" + y + "/" + (rest || ""); }
+      if ((m = p.match(/^\/assets\/sinm(\d{4})\/?(.*)$/))) to = yearUrl(m[1], m[2]);
+      else if ((m = p.match(/^\/sinm(\d{4})(?:\.html|\/)?$/))) to = yearUrl(m[1]) + "#schedule";
+      else if ((m = p.match(/^\/(\d{4})\/?(.*)$/))) to = yearUrl(m[1], m[2]);
+      else if ((m = p.match(/^\/archive\/(\d{4})\/?$/)) && +m[1] === cur) to = "/";
+      else if (/^\/invited\/?$/.test(p)) to = "/#invited";
+      else if (/^\/schedule\/?$/.test(p)) to = "/#schedule";
+      if (to && to !== p) location.replace(to + (to.indexOf("#") < 0 ? h : ""));
+    })();
+  </script>
+</head>
+<body>
+  <div class="wrap" style="padding:60px 20px">
+    <h1>Page not found</h1>
+    <p>This page doesn't exist. <a href="/">Go to the SINM home page</a>.</p>
+  </div>
+</body>
+</html>

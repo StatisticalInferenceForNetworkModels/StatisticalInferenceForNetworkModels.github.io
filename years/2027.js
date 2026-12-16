@@ -8,7 +8,7 @@ SINM.addYear({
   tagline: "A NetSci 2027 Satellite Symposium",
   date: "Monday, May 17, 2027",
   city: "Dresden, Germany",
-  hero: "/images/dresden.png",          // banner photo, kept in /images/
+  hero: "/assets/images/dresden.png",          // banner photo, kept in /assets/images/
 
   // Left-hand sidebar
   keyDates: [
@@ -19,7 +19,7 @@ SINM.addYear({
   links: [
     ["NetSci 2027", "https://netsci2027.github.io/"],
     ["Submit an abstract", "mailto:submissions@sinm.network"],
-    ["Example abstract (PDF)", "/files/SINM2018_paper_9.pdf"]
+    ["Example abstract (PDF)", "/assets/files/SINM2018_paper_9.pdf"]
   ],
 
   // Main text of the page
@@ -65,7 +65,7 @@ We hope for a broad range of topics to be covered, across theory, methodology, a
 
 <h1 id="instructions">Extended Abstract Instructions</h1>
 <ul>
-  <li>Extended abstract format. <a href="/files/SINM2018_paper_9.pdf">Example from 2018</a>.</li>
+  <li>Extended abstract format. <a href="/assets/files/SINM2018_paper_9.pdf">Example from 2018</a>.</li>
   <li>1-page maximum, PDF format.</li>
   <li>The PDF may contain a figure.</li>
   <li><strong style="color:#c0392b">Please remove all author names and affiliations from the abstract. Reviews will be double-blind.</strong></li>

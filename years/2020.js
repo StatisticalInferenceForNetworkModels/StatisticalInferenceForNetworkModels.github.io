@@ -2,7 +2,7 @@
 SINM.addYear({
   year: 2020,
   tagline: "A NetSci 2020 Satellite Symposium",
-  hero: "/images/netsci2020.jpg",
+  hero: "/assets/images/netsci2020.jpg",
   keyDates: [
     "Due July 15",
     "Reviews July 21",
@@ -46,7 +46,7 @@ The deadline for abstract submission is <strong>July 15, 2020</strong>, and acce
 <p><h1 id="instructions">Extended Abstract Instructions</h1>
 Abstract submission will be <strong>double blind</strong> and handled by EasyChair. Guidelines:
 <ul>
-<li>Extended abstract format. <a href="/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
+<li>Extended abstract format. <a href="/assets/files/SINM2018_paper_9.pdf">Example from 2018</a>. </li>
 <li>1-page maximum, PDF format.</li>
 <li>PDF may contain a figure.</li>
 <li><font color="red">Please remove all author names and affiliations from the abstract. Reviews will be double blind.</font></li>
