@@ -42,12 +42,23 @@ Watch the commas and quotes. If the page goes blank, a comma or quote is usually
 
 The home page now shows 2028, and 2027 moves to sinm.network/archive/2027/ and the year menu.
 
-## Previewing before you publish
+## Getting a copy
 
-The pages use absolute links (`/assets/...`), so double-clicking `index.html` won't display the site properly. To preview it locally:
+You need git and write access to this repository.
 
 ```
-cd ~/Desktop/HKU/SINM/SINM-website-repo
+git clone https://github.com/StatisticalInferenceForNetworkModels/StatisticalInferenceForNetworkModels.github.io.git
+```
+
+You can also edit single files directly on GitHub (open the file, then click the pencil icon).
+Changes made there go live just like a push.
+
+## Previewing before you publish
+
+The pages use absolute links (`/assets/...`), so double-clicking `index.html` won't display the site properly.
+To preview it locally, run this from inside the repository folder:
+
+```
 python3 -m http.server 8000
 ```
 
@@ -55,16 +66,18 @@ Then open http://localhost:8000 and press Ctrl+C in the terminal when you're don
 
 ## Publishing
 
+From inside the repository folder:
+
 ```
-cd ~/Desktop/HKU/SINM/SINM-website-repo
-git pull
+git pull                  # always start by getting other people's changes
 # ...make your edits...
 git add -A
 git commit -m "Describe what you changed"
 git push
 ```
 
-The site updates about a minute later.
+The site updates about a minute later. If `git push` is rejected because someone else pushed first,
+run `git pull` again, then `git push`.
 
 - **Undoing a mistake:** `git revert --no-edit HEAD`, then `git push`, restores the previous version.
 - **The old Jekyll site (up to 2026)** is saved permanently in the `old-site-2026-branch` branch and the `old-site-2026` tag.
