@@ -1,7 +1,6 @@
 # SINM website (sinm.network)
 
-This is a plain static site: no Jekyll, no build step, nothing to install.
-The same folder works on GitHub Pages or on Netlify.
+This is a plain static site to simplify things.
 
 ## What's where
 
