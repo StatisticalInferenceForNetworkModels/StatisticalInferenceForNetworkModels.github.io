@@ -80,4 +80,4 @@ The site updates about a minute later. If `git push` is rejected because someone
 run `git pull` again, then `git push`.
 
 - **Undoing a mistake:** `git revert --no-edit HEAD`, then `git push`, restores the previous version.
-- **The old Jekyll site (up to 2026)** is saved permanently in the `old-site-2026-branch` branch and the `old-site-2026` tag.
+- **The old Jekyll site (all editions up to 2026)** is saved permanently in the `legacy-jekyll-site` branch.
